@@ -39,6 +39,11 @@ This was a collaborative team project. My contribution included analysis, dashbo
 - Dashboard Design
 - Interactive Reporting
 
+## Files Included
+- Power BI dashboard file (.pbix)
+- Dashboard screenshots
+- README documentation
+
 ## Skills Demonstrated
 - Teamwork
 - Analytical Thinking
